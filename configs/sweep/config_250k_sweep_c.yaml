@@ -1,0 +1,73 @@
+# Sweep C: LSTM twin with moderate planning gate
+project:
+  name: TwinEdgeRL
+  version: 1.0.0
+  description: Sweep C lstm twin
+
+data:
+  trace_path: "data/alibaba_traces/"
+  processed_path: "data/processed/"
+  trace_file: "alibaba_2018.csv"
+  sample_size: 250000
+
+environment:
+  num_edge_nodes: 50
+  num_services: 100
+  container_cpu_range: [0.1, 4.0]
+  container_memory_range: [256, 4096]
+  node_cpu_capacity: 32
+  node_memory_capacity: 65536
+
+simulation:
+  episode_length: 1000
+  max_episodes: 100
+  timestep_duration: 60
+
+digital_twin:
+  model_type: "lstm"
+  input_dim: 64
+  hidden_dim: 192
+  output_dim: 64
+  num_layers: 3
+  prediction_horizon: 5
+  lstm_units: 256
+  learning_rate: 0.0005
+  weight_decay: 0.00001
+  max_grad_norm: 1.0
+
+semantic_gnn:
+  node_features: 32
+  edge_features: 16
+  hidden_channels: 64
+  num_layers: 3
+  dropout: 0.1
+
+rl_policy:
+  algorithm: "PPO"
+  hidden_dim: 128
+  learning_rate: 0.0002
+  gamma: 0.995
+  gae_lambda: 0.95
+  clip_range: 0.2
+  n_steps: 512
+  batch_size: 64
+  n_epochs: 10
+  max_grad_norm: 0.5
+  entropy_coef: 0.01
+
+planning:
+  prediction_error_threshold: 0.3
+  uncertainty_threshold: 0.2
+
+training:
+  num_training_episodes: 100
+  eval_frequency: 10
+  warmup_episodes: 5
+
+metrics:
+  track_reward: true
+  track_latency: true
+  track_power: true
+  track_migrations: true
+  track_sla_violations: true
+  track_utilization: true

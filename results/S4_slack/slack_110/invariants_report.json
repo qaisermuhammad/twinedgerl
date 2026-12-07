@@ -1,0 +1,12 @@
+{
+ "run_dir": "results/S4_slack/slack_110",
+ "episodes_checked": 1260,
+ "failures": [],
+ "n_failures": 0,
+ "weights": {
+  "alpha": 10.0,
+  "beta": 5.0,
+  "gamma_r": 2.0,
+  "delta": 1.0
+ }
+}

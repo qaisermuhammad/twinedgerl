@@ -1,0 +1,41 @@
+{
+ "stage": "S3",
+ "run": "score_overload_lo",
+ "command": [
+  "-u",
+  "run_revised_study.py",
+  "--loads",
+  "1.10",
+  "--update-every",
+  "1",
+  "--episode-length",
+  "400",
+  "--nodes",
+  "20",
+  "--episodes",
+  "30",
+  "--score-weights",
+  "overload=2.0",
+  "--seeds",
+  "7,11,13",
+  "--arms",
+  "twin_prior_lam4",
+  "--output",
+  "results/S3_sens/score_overload_lo",
+  "--resume",
+  "--skip-heuristics"
+ ],
+ "expected_cells": 3,
+ "reward_weights": {},
+ "commit": {
+  "id": "0f7d7e1e803870f810563d376c06ce688aeed983",
+  "kind": "git",
+  "files": 41,
+  "digest": "b65df0df294791250a8be46dd162128c0df6b45d00b0a3ccf9f9eec0b37769fe",
+  "when": "2026-11-06 19:12:56"
+ },
+ "code_digest": "b65df0df294791250a8be46dd162128c0df6b45d00b0a3ccf9f9eec0b37769fe",
+ "attempt": 1,
+ "launched": "2026-11-08 09:44:16",
+ "python": "3.14.7"
+}

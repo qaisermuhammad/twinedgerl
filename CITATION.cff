@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "TwinEdgeRL: code and results for On-Policy Planner Priors for Reinforcement-Learning Edge Scheduling"
+type: software
+license: MIT
+repository-code: "https://github.com/qaisermuhammad/twinedgerl"
+authors:
+  - name: "Qaiser Muhammad Abdur Rehman"
+  - name: "Mingchu Li"
+  - name: "Muhammad Khalid"
+  - name: "Rubina Riaz"
+  - name: "Irfan Haider"
+preferred-citation:
+  type: article
+  title: "On-Policy Planner Priors for Reinforcement-Learning Edge Scheduling: A Corrected Benchmark and a Negative Result Against Bin-Packing"
+  authors:
+    - name: "Qaiser Muhammad Abdur Rehman"
+    - name: "Mingchu Li"
+    - name: "Muhammad Khalid"
+    - name: "Rubina Riaz"
+    - name: "Irfan Haider"
+  journal: "Computer Networks"
+  publisher:
+    name: "Elsevier"
+  year: 2026

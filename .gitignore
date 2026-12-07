@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Alibaba trace and derived arrays (download with scripts/download_alibaba_v2018.*)
+data/alibaba_traces/*
+!data/alibaba_traces/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.tar.gz
+
+# Re-runs, logs and model files
+runs/
+logs/
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Archives and local secrets
+*.zip
+*.rar
+*.7z
+.env

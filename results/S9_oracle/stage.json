@@ -1,0 +1,42 @@
+{
+ "stage": "S9",
+ "run": "oracle",
+ "command": [
+  "-u",
+  "run_revised_study.py",
+  "--loads",
+  "1.10",
+  "--update-every",
+  "1",
+  "--episode-length",
+  "400",
+  "--nodes",
+  "20",
+  "--episodes",
+  "10",
+  "--oracle-seeds",
+  "7,11,13",
+  "--oracle-episodes",
+  "10",
+  "--seeds",
+  "7,11,13",
+  "--arms",
+  "prior_oracle_lam4,twin_prior_lam4,prior_persistence_lam4",
+  "--output",
+  "results/S9_oracle",
+  "--resume"
+ ],
+ "expected_cells": 30,
+ "reward_weights": {},
+ "commit": {
+  "id": "0f7d7e1e803870f810563d376c06ce688aeed983",
+  "kind": "git",
+  "files": 41,
+  "digest": "b65df0df294791250a8be46dd162128c0df6b45d00b0a3ccf9f9eec0b37769fe",
+  "when": "2026-11-06 19:12:56"
+ },
+ "code_digest": "b65df0df294791250a8be46dd162128c0df6b45d00b0a3ccf9f9eec0b37769fe",
+ "attempt": 1,
+ "launched": "2026-11-09 02:36:27",
+ "python": "3.14.7"
+}
